@@ -1,0 +1,103 @@
+#ifndef HEADER_H
+#define HEADER_H
+
+void hello_world();
+//void experiment();
+void temp_conversion();
+void cels_to_fer_conversion();
+void verify_getchar();
+void value_of_EOF();
+void fer_to_cels_conversion();
+void count_blank_tabs_newlines();
+void copy_input_with_special_char();
+void copy_input_with_single_blank();
+void replace();
+void input_one_word();
+void print_word_histogram(void);
+void histogram();
+void print_character_histogram();
+void wordcount();
+void getLine(char arr[], int lim);
+void charCopy(char from[], char to[]);
+void read_line();
+void print_long_lines();
+void print();
+void longest_line();
+void lengest_line();
+void more_than_8_ch();
+void remove_trailing_blanks();
+void delete_trailing();
+void reverse_input();
+void replace_tabs();
+void remove_comments();
+void fold_line();
+void remove_comment();
+void bracket_problem();
+void ntab();
+void detab();
+void rudimentary_syntax();
+void limits();
+void loop_equivalent();
+void hex_to_int();
+void squeeze();
+void setbit();
+void match_string();
+void m_s();
+void duplicate_char();
+void ex5();
+void ex();
+void upper_to_lower();
+void bitcount();
+void ex3_4();
+void syntax_error();
+void ex20();
+void m_ss();
+void ex22();
+void escape();
+void expand();
+void ex_5();
+void invert();
+void rightrot();
+void itob();
+void binsearch();
+void strindex();
+void atof();
+void program_entry();
+void macro();
+void swap();
+void itoaa();
+void recursive();
+void ungetch();
+void min_field();
+void calculator();
+void ex4_4();
+void ex4_5();
+void ungets();
+void strcat_3();
+void strend_4();
+void string_operation();
+void sorted_string();
+void year_month_day();
+void day_of_yearrr();
+void cal();
+void valid_number();
+void valid_float();
+void print_n_line();
+void sorted_line();
+void tab_handle();
+void ex_12();
+void sorted_list();
+void keyword_count();
+void ex6_5();
+void occurance();
+void cross_referencer();
+void lower_upper(int argc, char *argv[]);
+void ex7_3();
+void ex7_4();
+void ex5_16();
+
+
+
+
+
+#endif
